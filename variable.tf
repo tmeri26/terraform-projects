@@ -47,3 +47,31 @@ variable "ssh_location" {
   description = "the ip address that can ssh into the ec2"
   type        = string
 }
+
+# rds variables
+variable "database_snapshot_identifier" {
+  default     = "arn:aws:rds:us-east-1:181666684764:snapshot:dev-db-snapshot"
+  description = "the database snapshot arn"
+  type        = string
+}
+
+# rds variables
+variable "database_instance_class" {
+  default     = "db.t4g.micro"
+  description = "the database instance type"
+  type        = string
+}
+
+# rds variables
+variable "database_instance_identifier" {
+  default     = "dev-db"
+  description = "the database instance identifier"
+  type        = string
+}
+
+# rds variables
+variable "multi_az_deployment" {
+  default     = false
+  description = "create a standby db instance"
+  type        = bool
+}
