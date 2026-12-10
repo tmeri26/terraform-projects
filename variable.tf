@@ -75,3 +75,10 @@ variable "multi_az_deployment" {
   description = "create a standby db instance"
   type        = bool
 }
+
+# application load balancer variables
+variable "ssl_certificate_arn" {
+  default     = "arn:aws:acm:us-east-1:181666684764:certificate/342ddea0-f75a-4743-94f1-1be38d5b6600"
+  description = "ssl certificate arn"
+  type        = string
+}
